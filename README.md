@@ -3,4 +3,7 @@
 [![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/sagaevil530/tiny-spreadsheet-01-run-20261201-entry/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/sagaevil530/tiny-spreadsheet-01-run-20261201-entry/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
 
-From-scratch evaluator for make.fun's formula subset (SPEC.md): tokenizer, recursive-descent parser, spec coercions, all error codes, Excel date serials, circular references as `#CIRC!`. Run: `node main.ts` reads `/input`, writes `/output` (`MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR` override).
+From-scratch evaluator for make.fun's formula subset (SPEC.md): tokenizer,
+recursive-descent parser, spec coercions, all error codes, Excel date serials,
+circular references as `#CIRC!`. Run: `node main.ts` reads `/input`,
+writes `/output` (`MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR` override).
